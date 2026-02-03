@@ -1,0 +1,2 @@
+Welcome to the abschlussprojekt_software_design wiki!
+i hon infoll olle files bis heint nummeriert. schaug sie dor in dor reihenfolge un, donn versteasch es leichter. so hon i sie a programmiert, sien also ziemlich aufeinonder aufbauend. 
